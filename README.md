@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently a Year 3 SMU student studying Information Systems!
+🔭 I’m currently a Year 4 SMU student studying Information Systems!
 
 
 # 💻 Tech Stack:
